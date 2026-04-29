@@ -1,0 +1,47 @@
+/*
+  blanc — brand tokens
+  Replace these values with your brand. Everything in Blanc references these.
+  This is the only file you need to change.
+*/
+
+:root {
+  /* Brand — swap these for your product */
+  --brand-primary:     #1a1a1a;
+  --brand-secondary:   #4a4a4a;
+  --brand-accent:      #0066ff;
+  --brand-accent-soft: #e6f0ff;
+
+  /* Surface */
+  --surface-base:      #ffffff;
+  --surface-raised:    #f9f9f9;
+  --surface-sunken:    #f2f2f2;
+  --surface-overlay:   rgba(255, 255, 255, 0.92);
+
+  /* Text */
+  --text-primary:      #0d0d0d;
+  --text-secondary:    #5a5a5a;
+  --text-muted:        #999999;
+  --text-inverse:      #ffffff;
+  --text-on-accent:    #ffffff;
+
+  /* Border */
+  --border-default:    #e4e4e4;
+  --border-strong:     #c8c8c8;
+  --border-focus:      var(--brand-accent);
+
+  /* Status */
+  --status-success:    #16a34a;
+  --status-warning:    #d97706;
+  --status-error:      #dc2626;
+  --status-info:       #0284c7;
+
+  --status-success-bg: #f0fdf4;
+  --status-warning-bg: #fffbeb;
+  --status-error-bg:   #fef2f2;
+  --status-info-bg:    #f0f9ff;
+
+  /* Logo slot — set this to your logo URL */
+  --logo-url:          none;
+  --logo-width:        140px;
+  --logo-height:       32px;
+}

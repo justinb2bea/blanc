@@ -1,0 +1,11 @@
+{
+  "name": "blanc",
+  "version": "0.1.0",
+  "description": "AI-first design system — clean, white, drop-in brand ready",
+  "main": "blanc.css",
+  "scripts": {
+    "dev": "npx serve . --port 4000 --open"
+  },
+  "keywords": ["design-system", "ai-first", "css", "blanc"],
+  "license": "MIT"
+}

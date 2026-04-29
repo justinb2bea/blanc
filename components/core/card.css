@@ -1,0 +1,69 @@
+/*
+  blanc — card
+  Clean white containers. Brand drops in via accent border or header.
+*/
+
+.card {
+  background: var(--surface-base);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.card-padded {
+  padding: var(--space-6);
+}
+
+.card-sm {
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+}
+
+.card-lg {
+  border-radius: var(--radius-2xl);
+  padding: var(--space-8);
+}
+
+/* Elevated — use for modals, dropdowns, overlays */
+.card-elevated {
+  box-shadow: var(--shadow-lg);
+  border-color: transparent;
+}
+
+/* Interactive — hover state for clickable cards */
+.card-interactive {
+  cursor: pointer;
+  transition: box-shadow var(--duration-base) var(--ease-default),
+              transform var(--duration-base) var(--ease-default),
+              border-color var(--duration-base) var(--ease-default);
+}
+.card-interactive:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
+/* Accent top border — brand color strip at top */
+.card-accent-top {
+  border-top: 3px solid var(--brand-accent);
+}
+
+/* Sections */
+.card-header {
+  padding: var(--space-4) var(--space-6);
+  border-bottom: 1px solid var(--border-default);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.card-body {
+  padding: var(--space-6);
+}
+
+.card-footer {
+  padding: var(--space-4) var(--space-6);
+  border-top: 1px solid var(--border-default);
+  background: var(--surface-raised);
+}
