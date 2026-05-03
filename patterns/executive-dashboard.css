@@ -1,0 +1,103 @@
+/*
+  blanc - ExecutiveDashboard
+  First screen for buyer-facing AI products: money, proof, next action.
+*/
+
+.executive-dashboard {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.exec-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(320px, 0.7fr);
+  gap: var(--space-6);
+  align-items: stretch;
+}
+
+.exec-brief {
+  padding: var(--space-8);
+  background: var(--surface-base);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-2xl);
+}
+
+.exec-eyebrow {
+  margin-bottom: var(--space-4);
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+}
+
+.exec-title {
+  max-width: 760px;
+  font-size: clamp(var(--text-3xl), 4vw, var(--text-5xl));
+  line-height: var(--leading-tight);
+  font-weight: var(--font-bold);
+  letter-spacing: var(--tracking-tight);
+}
+
+.exec-copy {
+  max-width: 640px;
+  margin-top: var(--space-4);
+  color: var(--text-secondary);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+.exec-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-8);
+}
+
+.exec-proof {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.exec-proof-card {
+  padding: var(--space-5);
+  background: var(--brand-primary);
+  color: var(--text-inverse);
+  border-radius: var(--radius-2xl);
+}
+
+.exec-proof-label {
+  color: color-mix(in srgb, var(--text-inverse) 68%, transparent);
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+}
+
+.exec-proof-value {
+  margin-top: var(--space-3);
+  font-size: var(--text-4xl);
+  line-height: var(--leading-tight);
+  font-weight: var(--font-bold);
+  letter-spacing: var(--tracking-tight);
+}
+
+.exec-proof-detail {
+  margin-top: var(--space-2);
+  color: color-mix(in srgb, var(--text-inverse) 76%, transparent);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+
+.exec-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+@media (max-width: 1100px) {
+  .exec-hero,
+  .exec-metric-grid {
+    grid-template-columns: 1fr;
+  }
+}

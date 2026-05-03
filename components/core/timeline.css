@@ -1,0 +1,44 @@
+/*
+  blanc - timeline/activity feed
+*/
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.timeline-dot {
+  width: 10px;
+  height: 10px;
+  margin: 7px auto 0;
+  border-radius: var(--radius-full);
+  background: var(--brand-accent);
+  box-shadow: 0 0 0 4px var(--brand-accent-soft);
+}
+
+.timeline-content {
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--border-default);
+}
+
+.timeline-item:last-child .timeline-content {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.timeline-title {
+  font-weight: var(--font-medium);
+}
+
+.timeline-meta {
+  margin-top: var(--space-1);
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}

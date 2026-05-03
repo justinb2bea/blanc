@@ -14,11 +14,25 @@
 @import './components/core/button.css';
 @import './components/core/card.css';
 @import './components/core/nav.css';
+@import './components/core/app-shell.css';
+@import './components/core/badge.css';
+@import './components/core/empty-state.css';
+@import './components/core/metric.css';
+@import './components/core/table.css';
+@import './components/core/tabs.css';
+@import './components/core/timeline.css';
 
 /* AI-first patterns */
 @import './components/ai-first/voice-recorder.css';
 @import './components/ai-first/ai-thinking.css';
 @import './components/ai-first/score-display.css';
+
+/* Signature product patterns */
+@import './patterns/executive-dashboard.css';
+@import './patterns/opportunity-board.css';
+@import './patterns/agent-activity-rail.css';
+@import './patterns/evidence-drawer.css';
+@import './patterns/approval-gate.css';
 
 /* Utilities */
 .container {
@@ -26,6 +40,41 @@
   max-width: var(--container-xl);
   margin: 0 auto;
   padding: 0 var(--space-6);
+}
+
+.stack { display: flex; flex-direction: column; gap: var(--space-4); }
+.stack-sm { gap: var(--space-2); }
+.stack-lg { gap: var(--space-8); }
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+@media (max-width: 900px) {
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
 }
 
 .container-sm { max-width: var(--container-sm); }
@@ -49,6 +98,12 @@
   border: none;
   border-top: 1px solid var(--border-default);
   margin: var(--space-6) 0;
+}
+
+.surface-muted {
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
 }
 
 /* Section spacing */

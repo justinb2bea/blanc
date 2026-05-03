@@ -1,10 +1,12 @@
 {
   "name": "blanc",
   "version": "0.1.0",
+  "type": "module",
   "description": "AI-first design system — clean, white, drop-in brand ready",
   "main": "blanc.css",
   "scripts": {
-    "dev": "npx serve . --port 4000 --open"
+    "dev": "npx serve . --port 4000 --open",
+    "smoke": "node scripts/smoke.js"
   },
   "keywords": ["design-system", "ai-first", "css", "blanc"],
   "license": "MIT"

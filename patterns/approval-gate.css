@@ -1,0 +1,104 @@
+/*
+  blanc - ApprovalGate
+  Human control surface for governed AI actions.
+*/
+
+.approval-gate {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  background: var(--surface-base);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-2xl);
+}
+
+.approval-gate-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.approval-gate-title {
+  font-size: var(--text-xl);
+  line-height: var(--leading-snug);
+  font-weight: var(--font-semibold);
+}
+
+.approval-gate-copy {
+  margin-top: var(--space-2);
+  color: var(--text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+.approval-steps {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.approval-step {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-4);
+  background: var(--surface-raised);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+}
+
+.approval-step-index {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-full);
+  background: var(--surface-base);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-default);
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+}
+
+.approval-step.active {
+  background: var(--brand-accent-soft);
+  border-color: color-mix(in srgb, var(--brand-accent) 35%, var(--border-default));
+}
+
+.approval-step.active .approval-step-index {
+  background: var(--brand-accent);
+  color: var(--text-on-accent);
+  border-color: var(--brand-accent);
+}
+
+.approval-step-title {
+  font-weight: var(--font-medium);
+}
+
+.approval-step-detail {
+  margin-top: var(--space-1);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.approval-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-3);
+}
+
+@media (max-width: 700px) {
+  .approval-step {
+    grid-template-columns: 28px minmax(0, 1fr);
+  }
+
+  .approval-step > .badge {
+    grid-column: 2;
+    width: fit-content;
+  }
+
+  .approval-actions {
+    justify-content: flex-start;
+  }
+}

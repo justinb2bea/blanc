@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blanc Product Dashboard</title>
+  <link rel="stylesheet" href="../blanc.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="app-sidebar">
+      <div class="app-sidebar-brand">Blanc Product</div>
+      <nav class="app-sidebar-nav" aria-label="Main">
+        <a class="app-sidebar-link active" href="#">Overview</a>
+        <a class="app-sidebar-link" href="#">Opportunities</a>
+        <a class="app-sidebar-link" href="#">Agents</a>
+        <a class="app-sidebar-link" href="#">Approvals</a>
+      </nav>
+    </aside>
+
+    <main class="app-main">
+      <header class="app-header">
+        <div>
+          <h1 class="app-header-title">AI operating view</h1>
+          <p class="app-header-subtitle">Recommendations, evidence, agent work, and approvals in one place.</p>
+        </div>
+        <button class="btn btn-primary">Run analysis</button>
+      </header>
+
+      <section class="executive-dashboard">
+        <div class="exec-hero">
+          <div class="exec-brief">
+            <p class="exec-eyebrow">Business impact</p>
+            <h2 class="exec-title">The system found 12 actions worth prioritizing this week.</h2>
+            <p class="exec-copy">Each recommendation includes evidence, confidence, an owner agent, and the governance step required before execution.</p>
+            <div class="exec-actions">
+              <button class="btn btn-primary">Review actions</button>
+              <button class="btn btn-secondary">View evidence</button>
+            </div>
+          </div>
+          <div class="exec-proof">
+            <div class="exec-proof-card">
+              <p class="exec-proof-label">Projected value</p>
+              <p class="exec-proof-value">$84k</p>
+              <p class="exec-proof-detail">Estimated annual opportunity from approved recommendations.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="exec-metric-grid">
+          <div class="metric-card"><p class="metric-label">Ready</p><p class="metric-value">8</p><p class="metric-detail">Agent-prepared actions</p></div>
+          <div class="metric-card"><p class="metric-label">Needs approval</p><p class="metric-value">4</p><p class="metric-detail">Human review required</p></div>
+          <div class="metric-card"><p class="metric-label">Confidence</p><p class="metric-value">91%</p><p class="metric-detail">Average evidence score</p></div>
+          <div class="metric-card"><p class="metric-label">Agents</p><p class="metric-value">5</p><p class="metric-detail">Worked in parallel</p></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
